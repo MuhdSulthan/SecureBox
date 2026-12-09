@@ -1,0 +1,201 @@
+﻿> Task :gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:inspectClassesForKotlinIC UP-TO-DATE
+WARNING: The specified Android SDK Build Tools version (33.0.0) is ignored, as it is below the minimum supported version (34.0.0) for Android Gradle Plugin 8.6.0.
+Android SDK Build Tools 34.0.0 will be used.
+To suppress this warning, remove "buildToolsVersion '33.0.0'" from your build.gradle file, as each version of the Android Gradle Plugin now has a default version of the build tools.
+> Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+> Task :app:generateCodegenArtifactsFromSchema SKIPPED
+> Task :app:generatePackageList
+> Task :app:preBuild
+> Task :app:preDebugBuild
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-async-storage_async-storage:preBuild UP-TO-DATE
+> Task :react-native-async-storage_async-storage:preDebugBuild UP-TO-DATE
+> Task :react-native-async-storage_async-storage:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-document-picker:preBuild UP-TO-DATE
+> Task :react-native-document-picker:preDebugBuild UP-TO-DATE
+> Task :react-native-document-picker:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-fs:preBuild UP-TO-DATE
+> Task :react-native-fs:preDebugBuild UP-TO-DATE
+> Task :react-native-fs:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-gesture-handler:preBuild UP-TO-DATE
+> Task :react-native-gesture-handler:preDebugBuild UP-TO-DATE
+> Task :react-native-gesture-handler:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-get-random-values:preBuild UP-TO-DATE
+> Task :react-native-get-random-values:preDebugBuild UP-TO-DATE
+> Task :react-native-get-random-values:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-image-picker:preBuild UP-TO-DATE
+> Task :react-native-image-picker:preDebugBuild UP-TO-DATE
+> Task :react-native-image-picker:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-keychain:preBuild UP-TO-DATE
+> Task :react-native-keychain:preDebugBuild UP-TO-DATE
+> Task :react-native-keychain:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-randombytes:preBuild UP-TO-DATE
+> Task :react-native-randombytes:preDebugBuild UP-TO-DATE
+> Task :react-native-randombytes:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-safe-area-context:preBuild UP-TO-DATE
+> Task :react-native-safe-area-context:preDebugBuild UP-TO-DATE
+> Task :react-native-safe-area-context:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-screens:preBuild UP-TO-DATE
+> Task :react-native-screens:preDebugBuild UP-TO-DATE
+> Task :react-native-screens:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-vector-icons:preBuild UP-TO-DATE
+> Task :react-native-vector-icons:preDebugBuild UP-TO-DATE
+> Task :react-native-vector-icons:writeDebugAarMetadata UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :react-native-async-storage_async-storage:generateDebugResValues UP-TO-DATE
+> Task :react-native-async-storage_async-storage:generateDebugResources UP-TO-DATE
+> Task :react-native-async-storage_async-storage:packageDebugResources UP-TO-DATE
+> Task :react-native-document-picker:generateDebugResValues UP-TO-DATE
+> Task :react-native-document-picker:generateDebugResources UP-TO-DATE
+> Task :react-native-document-picker:packageDebugResources UP-TO-DATE
+> Task :react-native-fs:generateDebugResValues UP-TO-DATE
+> Task :react-native-fs:generateDebugResources UP-TO-DATE
+> Task :react-native-fs:packageDebugResources UP-TO-DATE
+> Task :react-native-gesture-handler:generateDebugResValues UP-TO-DATE
+> Task :react-native-gesture-handler:generateDebugResources UP-TO-DATE
+> Task :react-native-gesture-handler:packageDebugResources UP-TO-DATE
+> Task :react-native-get-random-values:generateDebugResValues UP-TO-DATE
+> Task :react-native-get-random-values:generateDebugResources UP-TO-DATE
+> Task :react-native-get-random-values:packageDebugResources UP-TO-DATE
+> Task :react-native-image-picker:generateDebugResValues UP-TO-DATE
+> Task :react-native-image-picker:generateDebugResources UP-TO-DATE
+> Task :react-native-image-picker:packageDebugResources UP-TO-DATE
+> Task :react-native-keychain:generateDebugResValues UP-TO-DATE
+> Task :react-native-keychain:generateDebugResources UP-TO-DATE
+> Task :react-native-keychain:packageDebugResources UP-TO-DATE
+> Task :react-native-randombytes:generateDebugResValues UP-TO-DATE
+> Task :react-native-randombytes:generateDebugResources UP-TO-DATE
+> Task :react-native-randombytes:packageDebugResources UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugResValues UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugResources UP-TO-DATE
+> Task :react-native-safe-area-context:packageDebugResources UP-TO-DATE
+> Task :react-native-screens:generateDebugResValues UP-TO-DATE
+> Task :react-native-screens:generateDebugResources UP-TO-DATE
+> Task :react-native-screens:packageDebugResources UP-TO-DATE
+> Task :react-native-vector-icons:generateDebugResValues UP-TO-DATE
+> Task :react-native-vector-icons:generateDebugResources UP-TO-DATE
+> Task :react-native-vector-icons:packageDebugResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+
+> Task :app:mergeDebugResources FAILED
+.\gradlew : ERROR: 
+[mipmap-xhdpi-v4/ic_launcher] C:\Users
+\muhds\Desktop\SecureBox\android\app\s
+rc\main\res\mipmap-xhdpi\ic_launcher.p
+ng [mipmap-xhdpi-v4/ic_launcher] C:\Us
+ers\muhds\Desktop\SecureBox\android\ap
+p\src\main\res\mipmap-xhdpi\ic_launche
+r.xml: Resource and asset merger: 
+Duplicate resources
+At line:1 char:93
++ ... top\SecureBox\android; 
+.\gradlew assembleDebug > 
+gradlew_out.txt 2>&1
++                            ~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpec 
+   ified: (ERROR: [mipmap-...icate r  
+  esources:String) [], RemoteExcept   
+ ion
+    + FullyQualifiedErrorId : NativeC 
+   ommandError
+ 
+ERROR: 
+[mipmap-xhdpi-v4/ic_launcher_round] C:
+\Users\muhds\Desktop\SecureBox\android
+\app\src\main\res\mipmap-xhdpi\ic_laun
+cher_round.png 
+[mipmap-xhdpi-v4/ic_launcher_round] C:
+\Users\muhds\Desktop\SecureBox\android
+\app\src\main\res\mipmap-xhdpi\ic_laun
+cher_round.xml: Resource and asset 
+merger: Duplicate resources
+ERROR: [mipmap-xxhdpi-v4/ic_launcher] 
+C:\Users\muhds\Desktop\SecureBox\andro
+id\app\src\main\res\mipmap-xxhdpi\ic_l
+auncher.png 
+[mipmap-xxhdpi-v4/ic_launcher] C:\User
+s\muhds\Desktop\SecureBox\android\app\
+src\main\res\mipmap-xxhdpi\ic_launcher
+.xml: Resource and asset merger: 
+Duplicate resources
+ERROR: 
+[mipmap-xxhdpi-v4/ic_launcher_round] C
+:\Users\muhds\Desktop\SecureBox\androi
+d\app\src\main\res\mipmap-xxhdpi\ic_la
+uncher_round.png 
+[mipmap-xxhdpi-v4/ic_launcher_round] C
+:\Users\muhds\Desktop\SecureBox\androi
+d\app\src\main\res\mipmap-xxhdpi\ic_la
+uncher_round.xml: Resource and asset 
+merger: Duplicate resources
+
+FAILURE: Build failed with an 
+exception.
+
+* What went wrong:
+Execution failed for task 
+':app:mergeDebugResources'.
+> [mipmap-xhdpi-v4/ic_launcher] C:\Use
+rs\muhds\Desktop\SecureBox\android\app
+\src\main\res\mipmap-xhdpi\ic_launcher
+.png	[mipmap-xhdpi-v4/ic_launcher] C:\
+Users\muhds\Desktop\SecureBox\android\
+app\src\main\res\mipmap-xhdpi\ic_launc
+her.xml: Error: Duplicate resources
+  [mipmap-xhdpi-v4/ic_launcher_round] 
+C:\Users\muhds\Desktop\SecureBox\andro
+id\app\src\main\res\mipmap-xhdpi\ic_la
+uncher_round.png	
+[mipmap-xhdpi-v4/ic_launcher_round] C:
+\Users\muhds\Desktop\SecureBox\android
+\app\src\main\res\mipmap-xhdpi\ic_laun
+cher_round.xml: Error: Duplicate 
+resources
+  [mipmap-xxhdpi-v4/ic_launcher] C:\Us
+ers\muhds\Desktop\SecureBox\android\ap
+p\src\main\res\mipmap-xxhdpi\ic_launch
+er.png	[mipmap-xxhdpi-v4/ic_launcher] 
+C:\Users\muhds\Desktop\SecureBox\andro
+id\app\src\main\res\mipmap-xxhdpi\ic_l
+auncher.xml: Error: Duplicate 
+resources
+  
+[mipmap-xxhdpi-v4/ic_launcher_round] C
+:\Users\muhds\Desktop\SecureBox\androi
+d\app\src\main\res\mipmap-xxhdpi\ic_la
+uncher_round.png	
+[mipmap-xxhdpi-v4/ic_launcher_round] C
+:\Users\muhds\Desktop\SecureBox\androi
+d\app\src\main\res\mipmap-xxhdpi\ic_la
+uncher_round.xml: Error: Duplicate 
+resources
+
+* Try:
+> Run with --stacktrace option to get 
+the stack trace.
+> Run with --info or --debug option 
+to get more log output.
+> Run with --scan to get full 
+insights.
+> Get more help at 
+https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 8s
+57 actionable tasks: 3 executed, 54 up-to-date

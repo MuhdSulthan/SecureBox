@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Currency Exchange Rate</string>
+    <string name="app_description">Real-time exchange rates and currency conversion</string>
+    
+    <!-- Alternative app names for stealth mode -->
+    <string name="calculator_name">Calculator Pro</string>
+    <string name="weather_name">Weather Today</string>
+    <string name="notes_name">Quick Notes</string>
+    <string name="clock_name">World Clock</string>
+    
+    <!-- Security strings -->
+    <string name="biometric_prompt_title">Authenticate</string>
+    <string name="biometric_prompt_subtitle">Use your fingerprint or face to access SecureBox</string>
+    <string name="biometric_prompt_description">Place your finger on the sensor or look at the camera</string>
+    <string name="biometric_prompt_negative_button">Use Password</string>
+    
+    <!-- Error messages -->
+    <string name="error_biometric_not_available">Biometric authentication is not available</string>
+    <string name="error_biometric_not_enrolled">No biometric credentials enrolled</string>
+    <string name="error_authentication_failed">Authentication failed</string>
+    
+    <!-- Permissions -->
+    <string name="permission_camera_title">Camera Permission</string>
+    <string name="permission_camera_message">This app needs camera access to take photos for secure storage</string>
+    <string name="permission_storage_title">Storage Permission</string>
+    <string name="permission_storage_message">This app needs storage access to save and retrieve encrypted files</string>
+</resources>
