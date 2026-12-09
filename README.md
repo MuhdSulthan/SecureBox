@@ -36,10 +36,6 @@ For full debug and release build instructions, see [BUILD.md](BUILD.md).
 3. Authenticate with biometrics or password
 4. Store and access your encrypted files securely
 
-## Security Notice
-
-This app uses cutting-edge post-quantum cryptography to protect against future quantum computer attacks. Your data is encrypted with military-grade security.
-
 ## License
 
 Private - All rights reserved
